@@ -152,7 +152,7 @@ More contents are coming soon....
 [3.1]: http://i.imgur.com/yCsTjba.png (google plus icon with padding)
 [4.1]: http://i.imgur.com/0o48UoR.png (github icon with padding)
 
-[1]: http://www.twitter.com/gokul_i
+[1]: https://x.com/gokulkrishh
 [2]: http://www.facebook.com/gokulkrishh
 [3]: https://plus.google.com/+GokulKalaikoven
 [4]: http://www.github.com/gokulkrishh
